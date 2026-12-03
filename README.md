@@ -9,11 +9,11 @@
 
 ### 🧑‍💻 About me
 
-- 🎓 Computer Science graduate from **BRAC University**
-- 🔬 Thesis: **UniNote**, a multimodal note-taking framework that turns lecture videos into notes using Whisper and keyframe extraction
-- 📊 I clean and analyse data with Python, pandas and SQL, and build models with scikit-learn, TensorFlow and PyTorch
-- 🌱 Currently building end-to-end data analysis and ML projects
-- 💼 Open to remote data analysis and machine learning roles
+- Computer Science graduate from **BRAC University**
+- Thesis: **UniNote**, a multimodal note-taking framework that turns lecture videos into notes using Whisper and keyframe extraction
+- I clean and analyse data with Python, pandas and SQL, and build models with scikit-learn, TensorFlow and PyTorch
+- Currently building end-to-end data analysis and ML projects
+- Open to remote data analysis and machine learning roles
 
 ### 🛠️ Tech stack
 
