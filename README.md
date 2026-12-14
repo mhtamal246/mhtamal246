@@ -44,4 +44,4 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [**UniNote**](https://github.com/evanmasrurjaber/UniNote-A-Multimodal-Notetaking-Framework) | Team thesis. Turns lecture videos into structured notes from the transcript and key frames. | Python, Whisper |
+| [**UniNote**](https://github.com/mhtamal246/UniNote-A-Multimodal-Notetaking-Framework) | Team thesis. Turns lecture videos into structured notes from the transcript and key frames. | Python, Whisper |
